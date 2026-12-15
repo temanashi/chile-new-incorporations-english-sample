@@ -3,6 +3,17 @@
 
 Row-level Chilean company incorporation records in English: one row per incorporation, each with its RUT tax ID, legal name, registry dates, domicile (commune and region), company type, and declared capital in CLP with a USD reference conversion. Built from the official records of Chile's Registro de Empresas y Sociedades, published via datos.gob.cl under CC BY.
 
+## What the full dataset adds
+
+- **1,665,169 incorporation records** (this sample: 100 from October 2026) — registration dates **2013-05-02 to 2026-10-31** (162 months), all 16 regions and 346 communes, in the same 22-column English format as this sample.
+- A unique RUT tax ID on every record, so monthly new incorporations are exact RUT diffs; declared capital in CLP with a USD reference conversion (Banco Central month-end rates, cross-checked 162/162 against SII tables).
+- A data dictionary and a validation report with every release (row counts match the source archive exactly; 0 records dropped).
+
+- **Full dataset ($59, one-time):** https://temanashi.gumroad.com/l/rdkpxn?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+- **Monthly updates ($19/month):** https://temanashi.gumroad.com/l/ohedgo?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+- **Free sample on Gumroad ($0, same records as here):** https://temanashi.gumroad.com/l/xiuhwx?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+- **Buying more than one country?** The 6-country bundle (Japan · Chile · Brazil · Ukraine · France · Thailand; $354 separately) is $199: https://temanashi.gumroad.com/l/myfyi?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+
 - **1,665,169 records**, registration dates **2013-05-02 to 2026-10-31** (162 months)
 - **22 columns** with English names and definitions, plus a data dictionary with the original Spanish source field for each column
 - **A unique RUT on every record** (1,665,169 distinct), so each incorporation is uniquely identified and monthly new incorporations are exact RUT diffs
@@ -97,9 +108,9 @@ Every record carries a unique RUT, so new incorporations between releases are ex
 
 ## Full dataset and updates
 
-- Full dataset, 1,665,169 records ($59, one-time): https://temanashi.gumroad.com/l/rdkpxn
-- Monthly updates — new incorporations by RUT first appearance, plus the refreshed full dataset ($19/month): https://temanashi.gumroad.com/l/ohedgo
-- Free sample on Gumroad (same 100 records as this repository): https://temanashi.gumroad.com/l/xiuhwx
+- Full dataset, 1,665,169 records ($59, one-time): https://temanashi.gumroad.com/l/rdkpxn?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+- Monthly updates — new incorporations by RUT first appearance, plus the refreshed full dataset ($19/month): https://temanashi.gumroad.com/l/ohedgo?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
+- Free sample on Gumroad (same 100 records as this repository): https://temanashi.gumroad.com/l/xiuhwx?utm_source=github&utm_medium=readme&utm_campaign=chile-incorporations
 - Product page: https://temanashi.pages.dev/en/data/chile-new-incorporations/
 - Release history: https://temanashi.pages.dev/en/data/chile-new-incorporations/updates/
 
